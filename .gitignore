@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+.pnpm-store
+pnpm-lock.yaml
+
+# Build outputs
+dist
+.next
+out
+build
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.DS_Store
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Turbo
+.turbo
+
+# OS
+Thumbs.db
+*.log
